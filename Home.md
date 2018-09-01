@@ -5,6 +5,7 @@ CountryPicker is a simple library that can show a country picker. See the exampl
 * Basic Usage
     - Dialog
     - Bottom Sheet
+    - CountryPicker methods
 * Sorting
     - Sort by Name
     - Sort by ISO
