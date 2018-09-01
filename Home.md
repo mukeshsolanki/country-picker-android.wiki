@@ -1,5 +1,7 @@
 CountryPicker is a simple library that can show a country picker. See the example to see more detail.
+
 [![Demo Video](https://img.youtube.com/vi/wgOn0zvpUUk/0.jpg)](https://www.youtube.com/watch?v=wgOn0zvpUUk)
+
 # Table of content
 * [Getting Started](https://github.com/mukeshsolanki/country-picker-android/wiki/Getting-Started)
 * [Basic Usage](https://github.com/mukeshsolanki/country-picker-android/wiki/Basic-Usage)
