@@ -6,7 +6,7 @@ CountryPicker.Builder builder =
         new CountryPicker.Builder().with(Context)
             .listener(OnCountryPickerListener);
 ```
-The OnCountryPickerListener is used to provide the country picked in the dialog or the bottom sheet.
+The `OnCountryPickerListener` is used to provide the country picked in the dialog or the bottom sheet.
 you can simply keep adding the customization options you would like to edit to the builder :)
 
 # Dialog
