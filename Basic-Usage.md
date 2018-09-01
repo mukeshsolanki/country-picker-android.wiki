@@ -28,14 +28,14 @@ picker.showBottomSheet(Activity)
 That's it and you should see the beautiful bottom sheet slide up.
 
 # Utility methods
-Apart from these methods the CountryPicker also provides some addtional methods that you could use
-* getAllCountries()
+Apart from these methods the CountryPicker also provides some additional methods that you could use
+* **getAllCountries()**
     - This method will get you a list of all the countries available.
-* getCountryFromSIM(Context)
+* **getCountryFromSIM(Context)**
     - This method will get the country based on the sim card in the device.
-* getCountryByLocale(Local)
-    - This method will get the country based on the local provided.
-* getCountryByName(String)
+* **getCountryByLocale(Locale)**
+    - This method will get the country based on the locale provided.
+* **getCountryByName(String)**
     - This method will return the country which matches the name provided.
-* getCountryByISO(String)
+* **getCountryByISO(String)**
     - This method will return the country based on the ISO code provided.
