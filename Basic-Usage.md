@@ -4,8 +4,9 @@ The country picker library is built using the builder pattern to help you easily
 ```java
 CountryPicker.Builder builder =
         new CountryPicker.Builder().with(Context)
-            .listener(MainActivity.this);
+            .listener(OnCountryPickerListener);
 ```
+The OnCountryPickerListener is used to provide the country picked in the dialog or the bottom sheet.
 you can simply keep adding the customization options you would like to edit to the builder :)
 
 # Dialog
