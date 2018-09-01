@@ -25,17 +25,17 @@ CountryPicker picker = builder.build();
 
 picker.showBottomSheet(Activity)
 ```
-That's it and you should see the a beautiful bottom sheet slide up.
+That's it and you should see the beautiful bottom sheet slide up.
 
 # Utility methods
-Apart from these methods the CountryPicker aslo provides some addtional methods that you could use
+Apart from these methods the CountryPicker also provides some addtional methods that you could use
 * getAllCountries()
-- This method will get you a list of all the countries available.
+    - This method will get you a list of all the countries available.
 * getCountryFromSIM(Context)
-- This method will get the country based on the sim card in the device.
+    - This method will get the country based on the sim card in the device.
 * getCountryByLocale(Local)
-- This method will get the country based on the local provided.
+    - This method will get the country based on the local provided.
 * getCountryByName(String)
-- This method will return the country which matches the name provided.
+    - This method will return the country which matches the name provided.
 * getCountryByISO(String)
-- This method will return the country based on the ISO code provided.
+    - This method will return the country based on the ISO code provided.
