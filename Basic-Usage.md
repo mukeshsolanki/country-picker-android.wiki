@@ -30,7 +30,7 @@ That's it and you should see the beautiful bottom sheet slide up.
 
 # Utility methods
 Apart from these methods the CountryPicker also provides some additional methods that you could use
-* **getCountryFromSIM(Context)**
+* **getCountryFromSIM()**
     - This method will get the country based on the sim card in the device.
 * **getCountryByLocale(Locale)**
     - This method will get the country based on the locale provided.
